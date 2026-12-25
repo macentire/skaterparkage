@@ -9,11 +9,11 @@ import Blog from "./pages/Blog.jsx"
 import About from "./pages/About.jsx"
 
 
-import { BrowserRouter, Routes, Route } from 'react-router';
+import { HashRouter, Routes, Route } from 'react-router';
 
 function App() {
     return (
-        <BrowserRouter>
+        <HashRouter>
             <Header />
             
             <div style={{marginInline: '2.5%'}}>
@@ -25,7 +25,7 @@ function App() {
                     <Route path="/blog" element={<Blog />} />
                 </Routes>
             </div>
-        </BrowserRouter>
+        </HashRouter>
     )
 }
 

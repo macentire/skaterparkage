@@ -1,0 +1,33 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.subtitle {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin-inline: 5px;
+
+    ul {
+
+        display: flex;
+        list-style: none;
+        justify-content: center;
+
+        font-family: var(--font-display);
+        font-style: italic;
+        font-size: clamp(1rem, 5vw, 2rem);
+        letter-spacing: var(--tracking-tight);
+
+        gap: var(--space-md);
+    }
+}
+

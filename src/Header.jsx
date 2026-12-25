@@ -3,7 +3,18 @@ import { useState } from 'react'
 import {Link} from "react-router"
 import "./Header.css"
 
+function NavButton(props){
+  return (
+      <Link to={`/${props.link_name.toLowerCase()}`}>
+        {props.link_name}
+      </Link>
+  );
+}
+
 function Header() {
+
+  const pages = ['Resume', 'Projects', 'Blog', 'About'];
+
   return (
     <div className="header">
       <div className="navbar">
@@ -14,24 +25,19 @@ function Header() {
           </h1>
 
           <p className="subtitle">
-          Computer Science | Music | Design
+            Computer Science | Music | Design
           </p>
         </div>
 
         <nav>
           <ul>
-            <li>
-              <Link to="/resume">Resume</Link>
-            </li>
-            <li>
-              <Link to="/projects">Projects</Link>
-            </li>
-            <li>
-              <Link to="/blog">Blog</Link>
-            </li>
-            <li>
-              <Link to="/About">About</Link>
-            </li>
+            {pages.map( (page) => (
+              <li key={page}>
+                <NavButton
+                  link_name={page}
+                />
+              </li>
+            ))}
           </ul>
         </nav>
 

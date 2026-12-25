@@ -2,6 +2,7 @@
     display: flex;
     flex-direction: column;
     gap: var(--space-sm);
+    margin: var(--space-sm);
 }
 
 .subtitle {
@@ -18,16 +19,40 @@
 
     ul {
 
+        height: 100%;
         display: flex;
         list-style: none;
-        justify-content: center;
+
+        margin: 0;
+        padding: 0;
+        gap: var(--space-sm);
 
         font-family: var(--font-display);
         font-style: italic;
         font-size: clamp(1rem, 5vw, 2rem);
         letter-spacing: var(--tracking-tight);
 
-        gap: var(--space-md);
+        li {
+            position: relative;
+            display: flex;
+            justify-content: center;
+
+            transition: background-color 200ms ease,
+                color 200ms ease;
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 5px;
+                width: 75%;
+                height: 2px;
+                background-color: currentColor;
+            }
+
+            &:hover {
+                background: var(--color-text);
+                color: var(--color-background);
+            }
+        }
     }
 }
-

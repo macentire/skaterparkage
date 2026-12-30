@@ -1,0 +1,18 @@
+.albums {
+    gap: 1rem;
+    li {
+        width: 100px;
+    }
+}
+
+.album {
+    width: 100%;
+    height: auto;
+
+    transition: width 0.3s ease, height 0.3s ease;
+
+    &:hover{
+        width: 200px;
+        height: auto;
+    }
+}

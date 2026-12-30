@@ -40,7 +40,7 @@ a {
   color: inherit;
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4{
     font-family: var(--font-display);
     font-style: italic;
     font-weight: 400;
@@ -61,6 +61,14 @@ h3 {
     font-size: clamp(1.25rem, 3vw, 2rem);
 }
 
+h4 {
+    font-size: clamp(1rem, 2vw, 2rem);
+}
+
 h1, h2, h3, p {
     margin: 0;
+}
+
+ul {
+    list-style: none;
 }
